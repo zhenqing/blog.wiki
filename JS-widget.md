@@ -1,8 +1,8 @@
 # Preview
 JS widget is widely used in websites. I'd like to list several examples and analyze them.
-1. zergnet
-'''
-<div class="atl-ad">
+## zergnet
+
+    <div class="atl-ad">
     	<div id="zergnet-widget-13737" style="text-align:center;">
 	    <a href="http://www.zergnet.com/?w=13737" target="_blank"><b>ZergNet</b></a>
 	</div>
@@ -17,11 +17,11 @@ JS widget is widely used in websites. I'd like to list several examples and anal
 				})();
 				</script>
     </div>
-'''
-2. disqus
-'''
-<div id="disqus_thread"></div>
-<script type="text/javascript">
+
+## disqus
+
+    <div id="disqus_thread"></div>
+    <script type="text/javascript">
     /* * * CONFIGURATION VARIABLES * * */
     var disqus_shortname = 'xxx';
 
@@ -31,5 +31,4 @@ JS widget is widely used in websites. I'd like to list several examples and anal
         dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
         (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
     })();
-</script>
-'''
+    </script>
