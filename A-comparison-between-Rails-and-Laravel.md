@@ -65,9 +65,9 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ### Syntax
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-||||
-||||
-||||
+|echo|{{ }}{!! !!}|<%= %>|
+|condition|@if() @elseif @else @endif @unless @endunless|<% if %><% else %><% end %>|
+|loop|@for @endfor @foreach($images as $image) @endforeach @while @endwhile|<% @images.each do |image| %><% end %>|
 ### Layout
 |   	|Laravel|  Rails|
 |---	|---	|---	|
