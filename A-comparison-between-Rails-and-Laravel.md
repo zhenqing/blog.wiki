@@ -12,5 +12,12 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ### Migrating
 ### Relationship
 ### Seeding
+### Validating
 ## Controller
+## View
+### Syntax
+### Layout
+### Assets
+## Console
+## Authentication
 ## Testing
