@@ -62,11 +62,6 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ||||
 ||||
 ## View
-|   	|Laravel|  Rails|
-|---	|---	|---	|
-||||
-||||
-||||
 ### Syntax
 |   	|Laravel|  Rails|
 |---	|---	|---	|
@@ -81,12 +76,20 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |yield|@yield('content')|<%= yield %>|
 |define|@section('content')@stop||
 |include|@include('view.name')|_form.html.erb <%= render 'form' %>|
+### Forms
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+|form tag|{{ Form::open(array('url' => 'foo/bar')) }}{{ Form::close() }}|<%= form_for(@image) do |f| %><% end %>|
+|field|echo Form::label('email', 'E-Mail Address');echo Form::text('email', 'example@gmail.com');Form::password Form::email Form::file Form::checkbox Form::number Form::date|<div class="field"><%= f.label :title %><br><%= f.text_field :title %></div><%= check_box_tag(:pet_dog) %><%= label_tag(:pet_dog, "I own a dog") %><%= radio_button_tag(:age, "child") %><%= date_field(:user, :born_on) %><%= range_field(:product, :discount, in: 1..100) %>|
+|submit|Form::submit('Click Me!');|<%= f.submit %>|
+|model binding|echo Form::model($user, array('route' => array('user.update', $user->id)))||
 ### Assets
 |   	|Laravel|  Rails|
 |---	|---	|---	|
 ||||
 ||||
 ||||
+### error&message
 ## Console
 |   	|Laravel|  Rails|
 |---	|---	|---	|
