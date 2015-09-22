@@ -10,18 +10,8 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |   	|Laravel|  Rails|
 |---	|---	|---	|
 |dependencies|composer.json|Gemfile|
-|single|"require": {
-        "php": ">=5.5.9",
-        "laravel/framework": "5.1.*",
-        "pingpong/generators": "~2.0"
-    }|gem 'sass-rails', '~> 5.0'|
-|group|"require-dev": {
-        "fzaninotto/faker": "~1.4",
-        "mockery/mockery": "0.9.*",
-        "phpunit/phpunit": "~4.0",
-        "phpspec/phpspec": "~2.1",
-        "laracasts/generators": "^1.1"
-    }|group :development, :test do end|
+|single|"require": {"php": ">=5.5.9","laravel/framework": "5.1.*","pingpong/generators": "~2.0"}|gem 'sass-rails','~> 5.0'|
+|group|"require-dev": {"fzaninotto/faker": "~1.4","mockery/mockery": "0.9.*","phpunit/phpunit": "~4.0","phpspec/phpspec": "~2.1","laracasts/generators": "^1.1"}|group :development, :test do end|
 ## Routing
 ## Database
 ### Migrating
