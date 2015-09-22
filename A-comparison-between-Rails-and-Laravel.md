@@ -13,16 +13,88 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |single|"require": {"php": ">=5.5.9","laravel/framework": "5.1.*","pingpong/generators": "~2.0"}|gem 'sass-rails','~> 5.0'|
 |group|"require-dev": {"fzaninotto/faker": "~1.4","mockery/mockery": "0.9.*","phpunit/phpunit": "~4.0","phpspec/phpspec": "~2.1","laracasts/generators": "^1.1"}|group :development, :test do end|
 ## Routing
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+|routing file|app\Http\routes.php|config\routes.rb|
+|regular routes|Route::get('/images','ImagesController@index');| get 'products/:id' => 'catalog#view'|
+|root|Route::get('/', function () {return view('welcome');});|root 'welcome#index'|
+|alias|Route::get('foo/{id?}', ['uses' => 'FooController@method', 'as' => 'name']);|get 'products/:id/purchase' => 'catalog#purchase', as: :purchase|
+## Middleware&Helper Method
 ## Database
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ### Migrating
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ### Relationship
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ### Seeding
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ### Validating
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ## Controller
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ## View
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ### Syntax
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ### Layout
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ### Assets
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ## Console
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ## Authentication
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
 ## Testing
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+||||
+||||
+||||
