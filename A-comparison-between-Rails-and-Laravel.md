@@ -20,7 +20,11 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |resources|Route::resource('articles','ArticleController');|resources :products|
 |root|Route::get('/', function () {return view('welcome');});|root 'welcome#index'|
 |alias|Route::get('foo/{id?}', ['uses' => 'FooController@method', 'as' => 'name']);|get 'products/:id/purchase' => 'catalog#purchase', as: :purchase|
-## Middleware&Helper Method
+## Helper Method
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+|link|"require": {"laravelcollective/html": "~5.0"}composer update 'providers' =['Collective\Html\HtmlServiceProvider',], 'aliases' => ['Form' => 'Collective\Html\FormFacade','Html' => 'Collective\Html\HtmlFacade',],||
+|link_to|{!!link_to('images/'.$image->id.'/show','Show')!!}|<%= link_to 'Edit', edit_image_path(image) %><%= link_to 'Destroy', image, method: :delete, data: { confirm: 'Are you sure?' } %>|
 ## Database
 |   	|Laravel|  Rails|
 |---	|---	|---	|
