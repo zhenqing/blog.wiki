@@ -17,6 +17,7 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |---	|---	|---	|
 |routing file|app\Http\routes.php|config\routes.rb|
 |regular routes|Route::get('/images','ImagesController@index');| get 'products/:id' => 'catalog#view'|
+|resources|Route::resource('articles','ArticleController');|resources :products|
 |root|Route::get('/', function () {return view('welcome');});|root 'welcome#index'|
 |alias|Route::get('foo/{id?}', ['uses' => 'FooController@method', 'as' => 'name']);|get 'products/:id/purchase' => 'catalog#purchase', as: :purchase|
 ## Middleware&Helper Method
