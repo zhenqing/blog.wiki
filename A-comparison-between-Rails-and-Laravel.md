@@ -76,9 +76,11 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ### Layout
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-||||
-||||
-||||
+|file|resources\views\layouts\mater.blade.php|app\views\layouts\application.html.erb|
+|extend|@extends('layouts.images')||
+|yield|@yield('content')|<%= yield %>|
+|define|@section('content')@stop||
+|include|@include('view.name')|_form.html.erb <%= render 'form' %>|
 ### Assets
 |   	|Laravel|  Rails|
 |---	|---	|---	|
