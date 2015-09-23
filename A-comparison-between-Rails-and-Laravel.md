@@ -40,7 +40,22 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |up|Schema::create('users', function (Blueprint $table) { $table->increments('id'); $table->string('name'); $table->string('email')->unique(); $table->string('password', 60); $table->rememberToken(); $table->timestamps(); });|create_table :images do |t| t.string :title t.string :url t.text :description t.timestamps null: false end|
 |down|Schema::drop('users');|Product.delete_all|
 |persistence|php artisan migrate|rake db:migrate|
+|rollback|php artisan migrate:rollback|bin/rake db:rollback bin/rake db:rollback STEP=3|
+|rollback all|php artisan migrate:reset|rake db:drop db:setup|
+|rollback&run|php artisan migrate:refresh|bin/rake db:migrate:redo STEP=3|
+### Model
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+|path|app|app\models|
+|import|use Illuminate\Database\Eloquent\Model;||
+|class|class Image extends Model|class Article < ActiveRecord::Base|
 ### Relationship
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+|many-to-one|public function user(){return $this->belongsTo('App\User');}|belongs_to :customer|
+|one-to-many| public function comments() { return $this->hasMany('App\Comment'); }|has_many :articles, dependent: :destroy|
+|one-to-one| public function phone() { return $this->hasOne('App\Phone'); }|has_one :account|
+### Seeding
 |   	|Laravel|  Rails|
 |---	|---	|---	|
 ||||
@@ -51,12 +66,6 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |---	|---	|---	|
 |whitelist|protected $fillable = ['title','url','description',];| attr_accessible :first, :last, :email attr_accessible :can_fire_missiles, :as => :admin|
 |blacklist|protected $guarded = ['price'];|attr_protected :can_fire_missiles|
-### Seeding
-|   	|Laravel|  Rails|
-|---	|---	|---	|
-||||
-||||
-||||
 ### Validating
 |   	|Laravel|  Rails|
 |---	|---	|---	|
