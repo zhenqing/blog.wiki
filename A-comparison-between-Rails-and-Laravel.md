@@ -28,8 +28,16 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ## Database
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-||||
-||||
+|config file|config\database.php|config\database.yml|
+|confi|```'connections' => [
+
+        'sqlite' => [
+            'driver'   => 'sqlite',
+            'database' => storage_path('database.sqlite'),
+            'prefix'   => '',
+        ],]```|```development:
+  <<: *default
+  database: db/development.sqlite3```|
 ||||
 ### Migrating
 |   	|Laravel|  Rails|
