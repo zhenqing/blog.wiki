@@ -55,6 +55,9 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |many-to-one|public function user(){return $this->belongsTo('App\User');}|belongs_to :customer|
 |one-to-many| public function comments() { return $this->hasMany('App\Comment'); }|has_many :articles, dependent: :destroy|
 |one-to-one| public function phone() { return $this->hasOne('App\Phone'); }|has_one :account|
+|many-to-many intervening model| public function posts() { return $this->hasManyThrough('Post', 'User'); } |has_many :patients, through: :appointments has_many :physicians, through: :appointments|
+|many-to-many direct|public function roles() { return $this->belongsToMany('App\Role'); }|has_and_belongs_to_many :parts|
+|eager loading N + 1 query problem|foreach (Book::with('author')->get() as $book){ echo $book->author->name;}$books = Book::with('author.contacts')->get();|has_many :orders, -> { includes :line_items }clients = Client.includes(:address).limit(10) Article.includes(:category, :comments) Article.includes(:comments).where(comments: { visible: true })|
 ### Seeding
 |   	|Laravel|  Rails|
 |---	|---	|---	|
