@@ -60,6 +60,13 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ||||
 ||||
 ||||
+### Request
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+|request|use todoparrot\Http\Requests\Request;||
+|superclass|class ContactFormRequest extends Request||
+|authorize| public function authorize(){return false;}||
+|rules|public function rules(){return ['name' => 'required','email' => 'required|email','message' => 'required',];}||
 ## Controller
 |   	|Laravel|  Rails|
 |---	|---	|---	|
