@@ -46,7 +46,8 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ### Mass Assignment
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-|fillable|protected $fillable = ['title','url','description',];| attr_accessible :first, :last, :email attr_accessible :can_fire_missiles, :as => :admin|
+|whitelist|protected $fillable = ['title','url','description',];| attr_accessible :first, :last, :email attr_accessible :can_fire_missiles, :as => :admin|
+|blacklist|protected $guarded = ['price'];|attr_protected :can_fire_missiles|
 ### Seeding
 |   	|Laravel|  Rails|
 |---	|---	|---	|
