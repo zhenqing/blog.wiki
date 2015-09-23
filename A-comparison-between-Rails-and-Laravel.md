@@ -78,11 +78,12 @@ The 2 frameworks share so much similarities, learning one is helping understandi
 |   	|Laravel|  Rails|
 |---	|---	|---	|
 ||public function store(Request $request){ $this->validate($request, [ 'title' => 'required|unique:posts|max:255', 'body' => 'required', ]); }|class Person < ActiveRecord::Base validates :name, :login, :email, presence: true end validates :name, length: { minimum: 2 }|
-|display error|@if (count($errors) > 0) <div class="alert alert-danger"> <ul> @foreach ($errors->all() as $error) <li>{{ $error }}</li> @endforeach </ul> </div>@endif||
+|display error|@if (count($errors) > 0) <div class="alert alert-danger"> <ul> @foreach ($errors->all() as $error) <li>{{ $error }}</li> @endforeach </ul> </div>@endif| <% if flash[:error] -%> <p class='error'><%=h flash[:error] %></p> <% end -%> <% if flash[:notice] -%> <p class='notice'><%=h flash[:notice] %></p> <% end -%>|
 ||||
 ### Request
 |   	|Laravel|  Rails|
 |---	|---	|---	|
+|command|php artisan make:request StoreBlogPostRequest||
 |request|use todoparrot\Http\Requests\Request;||
 |superclass|class ContactFormRequest extends Request||
 |authorize| public function authorize(){return false;}||
