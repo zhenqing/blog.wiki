@@ -43,6 +43,10 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ||||
 ||||
 ||||
+### Mass Assignment
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+|fillable|protected $fillable = ['title','url','description',];| attr_accessible :first, :last, :email attr_accessible :can_fire_missiles, :as => :admin|
 ### Seeding
 |   	|Laravel|  Rails|
 |---	|---	|---	|
@@ -92,7 +96,7 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ### error&message
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-|error|<ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul>|<% if @image.errors.any? %><div id="error_explanation"><h2><%= pluralize(@image.errors.count, "error") %> prohibited this image from being saved</h2><ul><% @image.errors.full_messages.each do |message| %><li><%= message %></li><% end %></ul></div><% end %>|
+|error|<ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul>|<% if @image.errors.any? %><div id="error_explanation"><%= pluralize(@image.errors.count, "error") %> prohibited this image from being saved<ul><% @image.errors.full_messages.each do |message| %><li><%= message %></li><% end %></ul></div><% end %>|
 ## Console
 |   	|Laravel|  Rails|
 |---	|---	|---	|
