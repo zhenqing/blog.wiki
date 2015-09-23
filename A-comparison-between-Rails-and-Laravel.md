@@ -96,7 +96,7 @@ The 2 frameworks share so much similarities, learning one is helping understandi
 |---	|---	|---	|
 |path|app\Http\Controllers\ImagesController.php|app\controllers\images_controllers.rb|
 |class|class ImagesController extends Controller|class ImagesController < ApplicationController|
-|before action||before_action :set_image, only: [:show, :edit, :update, :destroy]|
+|before action| public function __construct() { // Always run csrf protection before the request when posting $this->beforeFilter('csrf', array('on' => 'post')); // Here's something that happens after the request $this->afterFilter(function() { // something }); }|before_action :set_image, only: [:show, :edit, :update, :destroy]|
 ## View
 ### Syntax
 |   	|Laravel|  Rails|
