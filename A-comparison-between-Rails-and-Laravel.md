@@ -77,8 +77,8 @@ The 2 frameworks share so much similarities, learning one is helping understandi
 ### Validating
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-||||
-||||
+||public function store(Request $request){ $this->validate($request, [ 'title' => 'required|unique:posts|max:255', 'body' => 'required', ]); }|class Person < ActiveRecord::Base validates :name, :login, :email, presence: true end validates :name, length: { minimum: 2 }|
+|display error|@if (count($errors) > 0) <div class="alert alert-danger"> <ul> @foreach ($errors->all() as $error) <li>{{ $error }}</li> @endforeach </ul> </div>@endif||
 ||||
 ### Request
 |   	|Laravel|  Rails|
