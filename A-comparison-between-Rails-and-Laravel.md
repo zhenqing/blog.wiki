@@ -69,6 +69,9 @@ The 2 frameworks share so much similarities, learning one is helping understandi
 |code|class ImagesTableSeeder extends Seeder public function run() { Image::truncate(); Image::create([ 'title'=>'peach flower', 'url'=>'peach_flower', 'description'=>'beautiful on the branch' ]); } $this->call(ImagesTableSeeder::class);  DB::table('users')->insert([ 'name' => str_random(10), 'email' => str_random(10).'@gmail.com', 'password' => bcrypt('secret'), ]);|5.times do |i| Product.create(name: "Product ##{i}", description: "A product.")end|
 |factory| factory(App\User::class, 50)->create()->each(function($u) { $u->posts()->save(factory(App\Post::class)->make()); });||
 |command|php artisan make:seeder UserTableSeeder php artisan db:seed --class=UserTableSeeder php artisan migrate:refresh --seed|rake db:seed|
+### Pagination
+|   	|Laravel|  Rails|
+|---	|---	|---	|
 ### Mass Assignment
 |   	|Laravel|  Rails|
 |---	|---	|---	|
@@ -91,9 +94,9 @@ The 2 frameworks share so much similarities, learning one is helping understandi
 ## Controller
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-||||
-||||
-||||
+|path|app\Http\Controllers\ImagesController.php|app\controllers\images_controllers.rb|
+|class|class ImagesController extends Controller|class ImagesController < ApplicationController|
+|before action||before_action :set_image, only: [:show, :edit, :update, :destroy]|
 ## View
 ### Syntax
 |   	|Laravel|  Rails|
