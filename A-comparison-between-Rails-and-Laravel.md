@@ -29,26 +29,17 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |   	|Laravel|  Rails|
 |---	|---	|---	|
 |config file|config\database.php|config\database.yml|
-|config|
-```'connections' => [
-
-        'sqlite' => [
-            'driver'   => 'sqlite',
-            'database' => storage_path('database.sqlite'),
-            'prefix'   => '',
-        ],]```
-|
-```development:
-  <<: *default
-  database: db/development.sqlite3```
-|
-||||
+|config|'connections' => ['sqlite' => ['driver'   => 'sqlite','database' => storage_path('database.sqlite'),'prefix'   => '',],]|development:<<: *default database: db/development.sqlite3|
+|folder|database\factories,migrations,seeds|db\migrate,schema.rb,seeds.rb|
 ### Migrating
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-||||
-||||
-||||
+|command|php artisan make:migration create_users_table --create=users|bin/rails generate migration CreateProducts name:string|
+|import|use Illuminate\Database\Schema\Blueprint;use Illuminate\Database\Migrations\Migration;||
+|class|class CreateUsersTable extends Migration|class CreateImages < ActiveRecord::Migration|
+|up|Schema::create('users', function (Blueprint $table) { $table->increments('id'); $table->string('name'); $table->string('email')->unique(); $table->string('password', 60); $table->rememberToken(); $table->timestamps(); });|create_table :images do |t| t.string :title t.string :url t.text :description t.timestamps null: false end|
+|down|Schema::drop('users');|Product.delete_all|
+|persistence|php artisan migrate|rake db:migrate|
 ### Relationship
 |   	|Laravel|  Rails|
 |---	|---	|---	|
