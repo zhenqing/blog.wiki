@@ -108,9 +108,12 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 ## Console
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-||||
-||||
-||||
+|command|php artisan tinker|rails console|
+||App\Project::count();|Movie.where("total_gross >= ?", 100000000).order(:title)|
+|||rails dbconsole|
+|||helper.number_to_currency(1.50)|
+|||helper.title_tag(Movie.first)|
+|||rails console production|
 ## Authentication
 |   	|Laravel|  Rails|
 |---	|---	|---	|
