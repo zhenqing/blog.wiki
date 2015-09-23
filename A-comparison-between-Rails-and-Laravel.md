@@ -58,6 +58,10 @@ The 2 frameworks shared so much similarities, learning one is helping understand
 |many-to-many intervening model| public function posts() { return $this->hasManyThrough('Post', 'User'); } |has_many :patients, through: :appointments has_many :physicians, through: :appointments|
 |many-to-many direct|public function roles() { return $this->belongsToMany('App\Role'); }|has_and_belongs_to_many :parts|
 |eager loading N + 1 query problem|foreach (Book::with('author')->get() as $book){ echo $book->author->name;}$books = Book::with('author.contacts')->get();|has_many :orders, -> { includes :line_items }clients = Client.includes(:address).limit(10) Article.includes(:category, :comments) Article.includes(:comments).where(comments: { visible: true })|
+### Query
+|   	|Laravel|  Rails|
+|---	|---	|---	|
+|scope| public function scopeDone($query) { return $query->where('done', 1); } $completedTasks = Task::done()->get();|scope :published, -> { where(published: true) } category.articles.published|
 ### Seeding
 |   	|Laravel|  Rails|
 |---	|---	|---	|
