@@ -257,3 +257,14 @@ class widget_wpmemwidget extends WP_Widget {
 	}
 }
 ```
+When install a plugin, what it does is just downloading the folder into `wp-content/plugins`, when activate a plugin, it will change the value of `active_plugins` in `wp_options` in the database. The value is like:
+```
+a:4:{i:0;s:23:"slider-image/slider.php";i:1;s:35:"wp-category-tag-could/bootstrap.php";i:2;s:25:"wp-members/wp-members.php";i:3;s:27:"wp-super-cache/wp-cache.php";}
+```
+`slider-image/slider.php` is the entrance of the plugin. When click `edit`, it will redirect to `wp-admin/plugin-editor.php` and will list out the files inside this plugin to make you to edit them.
+```
+if ( is_writeable($real_file) ) {
+		$f = fopen($real_file, 'w+');
+		fwrite($f, $newcontent);
+		fclose($f);
+```
