@@ -122,9 +122,10 @@ The 2 frameworks share so much similarities, learning one is helping understandi
 ### Assets
 |   	|Laravel|  Rails|
 |---	|---	|---	|
-||||
-||||
-||||
+|folder||app/assets/images,app/assets/javascripts,app/assets/stylesheets|
+|file||application.js,application.css|
+|external||vendor/assets/javascripts,vendor/assets/stylesheets|
+|include||*= require_tree . *= require bootstrap *= require_self|
 ### error&message
 |   	|Laravel|  Rails|
 |---	|---	|---	|
