@@ -139,6 +139,7 @@ The 2 frameworks share so much similarities, learning one is helping understandi
 |||helper.number_to_currency(1.50)|
 |||helper.title_tag(Movie.first)|
 |||rails console production|
+|embeded in page||<% console%>|
 ## Authentication
 |   	|Laravel|  Rails|
 |---	|---	|---	|
